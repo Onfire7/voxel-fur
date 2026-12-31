@@ -1,0 +1,24 @@
+{
+  "name": "voxel-fur",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A DiceBear avatar style: anthropomorphic animals on the Voxel Art body.",
+  "license": "CC0-1.0",
+  "type": "module",
+  "exports": {
+    ".": "./dist/voxel-fur.json",
+    "./voxel-fur.json": "./dist/voxel-fur.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "preview": "node scripts/preview.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@dicebear/core": "^11.2.1",
+    "@dicebear/styles": "^11.2.1"
+  }
+}
