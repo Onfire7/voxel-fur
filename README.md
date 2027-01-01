@@ -42,6 +42,13 @@ Differences:
 - `top` has no `animalEars` and `bunnyEars` hoods and shows up in 45 % of avatars instead of 96 %
   (`topProbability`). Without the hoods, a seed can get a different hairstyle than in Voxel Art.
 
+## Related styles
+
+- [Voxel Fur Poses](https://github.com/Onfire7/voxel-fur-poses): this style with sitting, lying, waving, cheering and
+  things to hold.
+- [Voxel Art Poses](https://github.com/Onfire7/voxel-art-poses) and
+  [Voxel Bot Poses](https://github.com/Onfire7/voxel-bot-poses): the same poses for people and robots.
+
 ## Development
 
 ```sh
